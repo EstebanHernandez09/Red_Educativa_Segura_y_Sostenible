@@ -10,7 +10,7 @@ El laboratorio permite visualizar y revisar la topología diseñada, las configu
 
 ### Enlace de descarga del laboratorio
 
-https://unadvirtualedu-my.sharepoint.com/:u:/g/personal/jegomezhe_unadvirtual_edu_co/IQD4mRwJlQOnS4hmzpglyETFAWHJYe5SZ6Kke_QHMiTTrZI?e=CNPj5f
+https://unadvirtualedu-my.sharepoint.com/:u:/g/personal/jegomezhe_unadvirtual_edu_co/IQBTTJymqNmIS6LSfDp_jC-cAVjKX1MB-zVAe7_2MoquJrA?e=sNixA5
 
 ## Objetivos
 
